@@ -64,14 +64,15 @@ button{font-family:inherit;cursor:pointer}
 .pill{display:inline-block;padding:2px 6px;border-radius:4px;font-size:11px;font-weight:700;margin-right:6px}
 .pill.buy{background:#fdecea;color:#d24f45}.pill.sell{background:#e8f0fb;color:#1261c4}
 
-/* ── 반응형 표준: 폰(~767) 그대로 · 폴더블 펼침/태블릿(768~) 넓힘 · PC(1024~) 왼쪽 메뉴 ── */
+/* ── 반응형 표준: 폰(~767) 그대로 · 폴더블 펼침/태블릿(768~) 넓힘 · PC(1024~) 화면 전체 + 왼쪽 메뉴 ── */
 @media (min-width:768px){
   .app{max-width:720px}
   .nav,.sheet{max-width:720px}
 }
 @media (min-width:1024px){
-  .app{max-width:1040px;padding-bottom:0;padding-left:96px}
-  .nav{top:0;bottom:0;left:max(0px,calc(50% - 520px));transform:none;width:88px;max-width:none;flex-direction:column;justify-content:flex-start;border-top:0;border-right:1px solid #e6e9ef;padding-top:16px}
+  body{background:#fff}
+  .app{max-width:none;margin:0 0 0 96px;padding:0 max(24px, calc((100vw - 96px - 1200px) / 2))}
+  .nav{top:0;bottom:0;left:0;transform:none;width:96px;max-width:none;flex-direction:column;justify-content:flex-start;border-top:0;border-right:1px solid #e6e9ef;padding-top:16px}
   .nav button{flex:none;padding:14px 0}
   .toast{bottom:24px}
   .modal{align-items:center}
