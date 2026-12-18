@@ -63,3 +63,17 @@ button{font-family:inherit;cursor:pointer}
 .cancel{border:1px solid #d24f45;color:#d24f45;background:#fff;border-radius:6px;padding:4px 10px;font-size:12px}
 .pill{display:inline-block;padding:2px 6px;border-radius:4px;font-size:11px;font-weight:700;margin-right:6px}
 .pill.buy{background:#fdecea;color:#d24f45}.pill.sell{background:#e8f0fb;color:#1261c4}
+
+/* ── 반응형 표준: 폰(~767) 그대로 · 폴더블 펼침/태블릿(768~) 넓힘 · PC(1024~) 왼쪽 메뉴 ── */
+@media (min-width:768px){
+  .app{max-width:720px}
+  .nav,.sheet{max-width:720px}
+}
+@media (min-width:1024px){
+  .app{max-width:1040px;padding-bottom:0;padding-left:96px}
+  .nav{top:0;bottom:0;left:max(0px,calc(50% - 520px));transform:none;width:88px;max-width:none;flex-direction:column;justify-content:flex-start;border-top:0;border-right:1px solid #e6e9ef;padding-top:16px}
+  .nav button{flex:none;padding:14px 0}
+  .toast{bottom:24px}
+  .modal{align-items:center}
+  .sheet{border-radius:16px}
+}
