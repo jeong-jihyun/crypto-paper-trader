@@ -65,9 +65,11 @@ button{font-family:inherit;cursor:pointer}
 .pill.buy{background:#fdecea;color:#d24f45}.pill.sell{background:#e8f0fb;color:#1261c4}
 
 /* ── 반응형 표준: 폰(~767) 그대로 · 폴더블 펼침/태블릿(768~) 넓힘 · PC(1024~) 화면 전체 + 왼쪽 메뉴 ── */
-@media (min-width:768px){
-  .app{max-width:720px}
-  .nav,.sheet{max-width:720px}
+/* 반응형 표준(안드로이드 창 크기 기준): 폰(~599) 그대로 · 펼친 폴드/태블릿(600~1023) 화면 꽉 채움 · PC(1024~) 왼쪽 메뉴 */
+@media (min-width:600px){
+  .app{max-width:none}
+  .nav{max-width:none}
+  .sheet{max-width:720px}
 }
 @media (min-width:1024px){
   body{background:#fff}
